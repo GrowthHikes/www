@@ -16,6 +16,7 @@ import Technologies from './pages/Technologies';
 import Blog from './pages/Blog';
 import Careers from './pages/Careers';
 import Contact from './pages/Contact';
+import AdminCRM from './pages/AdminCRM';
 
 // Scroll to top on route change & prevent scroll jump on refresh
 function ScrollToTop() {
@@ -103,6 +104,10 @@ export default function App() {
             <Route
               path="/contact"
               element={<Contact />}
+            />
+            <Route
+              path="/admin"
+              element={<AdminCRM />}
             />
           </Routes>
         </main>

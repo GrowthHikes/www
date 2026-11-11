@@ -2,8 +2,16 @@
   "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
   "name": "growthhikes-www",
   "compatibility_date": "2026-10-29",
+  "compatibility_flags": ["nodejs_compat"],
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "growthhikes-crm",
+      "database_id": "growthhikes-crm-d1"
+    }
+  ]
 }
