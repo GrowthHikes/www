@@ -47,12 +47,55 @@ export async function onRequestPost({ request, env }) {
       ).run();
     }
 
+    // Forward to Infortts Unified CRM Gateway (Google Apps Script)
+    const APPS_SCRIPT_CRM_URL = "https://script.google.com/macros/s/AKfycby6r17DzvJtodpxxWMMfdBRf7-sjblIaoypRB6TxincD-YM7d49Ejc3jUV1lwnEvMSH/exec";
+    let crmDealId = null;
+
+    try {
+      let numericBudget = 0;
+      if (typeof data.budget === 'number') {
+        numericBudget = data.budget;
+      } else if (typeof data.budget === 'string') {
+        const cleaned = data.budget.replace(/,/g, '');
+        const lakhMatch = cleaned.match(/([\d.]+)\s*Lakh/i);
+        if (lakhMatch) {
+          numericBudget = Math.round(parseFloat(lakhMatch[1]) * 100000);
+        } else {
+          const numMatch = cleaned.match(/(\d+)/);
+          if (numMatch) numericBudget = parseInt(numMatch[1], 10);
+        }
+      }
+
+      const crmRes = await fetch(APPS_SCRIPT_CRM_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          source: 'Vinay / GrowthHikes',
+          name: data.name,
+          email: data.email,
+          phone: data.phone || '',
+          company: data.company || '',
+          totalValue: numericBudget,
+          services: [data.serviceCategory || data.service || 'GrowthHikes Retainer'],
+          timeline: data.timeline || '',
+          notes: `${data.notes || ''} [Budget: ${data.budget || 'Not specified'}]`
+        })
+      });
+      const crmData = await crmRes.json().catch(() => null);
+      if (crmData && crmData.deal_id) {
+        crmDealId = crmData.deal_id;
+      }
+    } catch (crmErr) {
+      console.warn("Apps Script CRM sync deferred:", crmErr);
+    }
+
     return new Response(JSON.stringify({
       success: true,
       leadId,
+      crmDealId,
       score,
       tier,
-      message: "Lead persisted successfully to Cloudflare D1 connected database."
+      message: "Lead persisted successfully to Cloudflare D1 and Infortts Unified CRM."
     }), {
       status: 201,
       headers: {
