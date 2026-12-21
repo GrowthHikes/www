@@ -85,17 +85,16 @@ export default function LeadBookingModal({ isOpen, onClose, initialData = {} }) 
       localStorage.setItem('growthhikes_leads', JSON.stringify(existing));
     } catch {}
 
-    // Dispatch to API if configured
-    if (PUBLIC_API_URL) {
-      try {
-        await fetch(`${PUBLIC_API_URL}/api/leads`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(submissionPayload),
-        });
-      } catch (err) {
-        console.warn('API sync deferred; lead saved locally', err);
-      }
+    // Dispatch to Cloudflare D1 Native Edge API
+    try {
+      const endpoint = PUBLIC_API_URL ? `${PUBLIC_API_URL}/api/leads` : '/api/leads';
+      await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(submissionPayload),
+      });
+    } catch (err) {
+      console.warn('API sync deferred; lead saved locally', err);
     }
 
     setTimeout(() => {
