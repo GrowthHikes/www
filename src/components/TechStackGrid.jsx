@@ -81,20 +81,20 @@ export default function TechStackGrid() {
         {/* Bottom Banner with Stats */}
         <div className="tech-bottom-stats">
           <div className="tech-stat-block">
-            <span className="tech-stat-num">100%</span>
-            <span className="tech-stat-desc">TypeScript & Type-Safe Code</span>
+            <span className="tech-stat-num">TypeScript</span>
+            <span className="tech-stat-desc">Typed application code</span>
           </div>
           <div className="tech-stat-block">
-            <span className="tech-stat-num">&lt;800ms</span>
-            <span className="tech-stat-desc">Next.js LCP Page Speed</span>
+            <span className="tech-stat-num">Next.js</span>
+            <span className="tech-stat-desc">Server-rendered web applications</span>
           </div>
           <div className="tech-stat-block">
-            <span className="tech-stat-num">60 FPS</span>
-            <span className="tech-stat-desc">Flutter & React Native Framerate</span>
+            <span className="tech-stat-num">Mobile</span>
+            <span className="tech-stat-desc">Flutter & React Native apps</span>
           </div>
           <div className="tech-stat-block">
-            <span className="tech-stat-num">99.99%</span>
-            <span className="tech-stat-desc">Cloudflare Edge & AWS SLA Uptime</span>
+            <span className="tech-stat-num">Cloud</span>
+            <span className="tech-stat-desc">Deployment choices by project</span>
           </div>
         </div>
       </div>

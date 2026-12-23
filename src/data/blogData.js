@@ -1,62 +1,51 @@
 export const BLOG_POSTS = [
   {
-    id: 'how-we-scaled-d2c-brand-3x-roas',
+    id: 'd2c-meta-capi-campaign-workflow',
     slug: 'scaling-d2c-with-meta-capi-reels',
-    title: 'How We Scaled a D2C Apparel Brand to 3.8x ROAS Using Server-Side CAPI and Viral Hooks',
-    excerpt: 'Detailed teardown of fixing iOS 14.5+ attribution loss using Cloudflare Workers CAPI and A/B testing 15 vertical video hooks.',
+    title: 'A D2C Campaign Workflow for Meta Ads and Server-Side Measurement',
+    excerpt: 'A practical overview of server-side event measurement and creative testing for ecommerce campaigns.',
     date: 'Oct 24, 2026',
     author: 'Growth Team',
     category: 'Paid Ads',
     readTime: '6 min read',
     tags: ['Paid Ads', 'Meta CAPI', 'Social Media'],
-    content: `When client client acquisition costs (CAC) skyrocketed following browser tracking restrictions and iOS cookie limits, our team rebuilt their entire attribution and creative engine from the ground up.
+    content: `Browser and platform changes can affect campaign measurement. This guide outlines a workflow for connecting store events to ad reporting and testing creative.
 
-### The Core Problem: 42% Attribution Blackout
-The brand was relying purely on standard client-side browser pixels. Up to 42% of checkout events were completely lost or misattributed inside Meta Ads Manager. The ad delivery algorithm was operating blind, optimizing towards cheap clicks rather than high-intent buyers.
+### Review the measurement setup
+Check which store events are sent to the ad platform, how they are matched, and where consent or platform rules limit collection. Compare event totals across systems before drawing conclusions.
 
-### Step 1: Server-Side Meta Conversions API (CAPI) on Cloudflare Edge
-We deployed a dedicated Cloudflare Worker microservice that captures Purchase and AddToCart webhooks directly from the store backend:
-- Direct server-to-server payload dispatch to Meta Graph API v21.0.
-- Preserved SHA256 hashed emails, phone numbers, and external click IDs (fbc/fbp).
-- Event Match Quality (EMQ) jumped from 4.8/10 to 9.2/10 within 72 hours.
+### Connect store events to reporting
+The Meta Conversions API can receive server-side events from an ecommerce backend. The implementation, fields, consent requirements, and matching quality depend on the store and its configuration.
 
-### Step 2: High-Velocity Creative Testing
-We shot 12 dynamic product showcase videos using macro lenses and fast-paced editing:
-1. Pattern Interrupt Hook (0-3s): First 3 seconds featured rapid text overlays and tactile fabric sounds.
-2. Value Proposition (3-8s): Highlighted wrinkle-free, all-weather comfort.
-3. Call-to-Action (8-15s): Limited-time bundle discounts with direct link to instant checkout.
+### Test creative
+Prepare variants with different product demonstrations, messages, and calls to action. Set a test period and budget that fit the campaign, then compare results against a defined baseline.
 
-### The Measured Outcomes
-- Blended ROAS scaled from 1.4x to 3.82x across 60 days.
-- Cost Per Acquisition (CPA) dropped by 37%.
-- Over 4,200 incremental orders processed with zero tracking drop-offs.`
+### Measure the results
+Review spend, attributed orders, acquisition cost, and event quality together. Results vary by product, audience, budget, platform settings, and campaign period.`
   },
   {
     id: 'why-nextjs-15-crushes-core-web-vitals',
     slug: 'nextjs-15-core-web-vitals-guide',
-    title: 'Why Next.js 15 & Edge Rendering Crushes Core Web Vitals for E-Commerce',
-    excerpt: 'Breaking down how sub-800ms Largest Contentful Paint (LCP) directly boosted conversion rates by 28% for our retail clients.',
+    title: 'Core Web Vitals in E-commerce: A Next.js 15 Guide',
+    excerpt: 'A guide to measuring and improving page experience on ecommerce storefronts.',
     date: 'Oct 18, 2026',
     author: 'Software Engineering',
     category: 'Local SEO',
     readTime: '8 min read',
     tags: ['Web Dev', 'Next.js', 'Local SEO'],
-    content: `Slow page load times silently kill online sales. Industry data consistently proves that every additional 100ms of load latency reduces conversion rates by up to 7%.
+    content: `Page performance affects how shoppers use an online store. Core Web Vitals provide measures for loading, interaction, and layout stability.
 
 ### The Bottleneck with Legacy WordPress & Monolithic Platforms
 Many online stores suffer from bloated plugins, render-blocking JavaScript bundles, and slow server response times (TTFB > 1.2s). Mobile visitors on 4G networks frequently bounce before the hero image even finishes rendering.
 
 ### The Modern Jamstack Solution: Next.js 15 App Router
 Our engineering team refactored the storefront onto Next.js 15 with React Server Components (RSC):
-- Server-Rendered HTML: 0kb client-side JavaScript required for initial paint.
-- Automatic Image Optimization: Modern AVIF and WebP formats served automatically based on browser support.
-- Global Edge Deployment: Static assets and cached dynamic routes served from 300+ worldwide Cloudflare and AWS edge locations.
+- Server rendering can send page content before client-side scripts finish loading. The amount of JavaScript depends on the features used.
+- Image formats and sizes can be selected to suit browser support and page requirements.
+- Edge caching can serve static assets closer to visitors. Results depend on the hosting setup and cache configuration.
 
-### Real Performance Benchmark Results
-- Largest Contentful Paint (LCP): Reduced from 3.4 seconds to 640ms.
-- First Input Delay (FID / INP): Maintained below 16ms for buttery 60 FPS scrolling.
-- Cumulative Layout Shift (CLS): Strictly zero (0.000).
-- Revenue Impact: Direct 28% increase in mobile add-to-cart conversion rate within the first 30 days of launch.`
+### Measure page experience
+Record LCP, INP, and CLS on representative pages before and after changes. Test on the devices and network conditions your customers use. Performance and conversion results depend on the site and test conditions.`
   },
   {
     id: 'fpv-drone-real-estate-walkthroughs',
@@ -86,30 +75,23 @@ Using custom-built, lightweight CineWhoop drones equipped with protected ducted 
   {
     id: 'whatsapp-cloud-api-cart-recovery',
     slug: 'whatsapp-cloud-api-vs-email-retention',
-    title: 'WhatsApp Cloud API vs Traditional Email: Higher Open Rates on Cart Recovery',
-    excerpt: 'Why transactional WhatsApp automation typically outperforms traditional email sequences for Indian and international buyers.',
+    title: 'WhatsApp Cloud API and Email for Cart Recovery',
+    excerpt: 'How to compare messaging channels within an ecommerce retention workflow.',
     date: 'Oct 04, 2026',
     author: 'Automation Lab',
     category: 'WhatsApp API',
     readTime: '7 min read',
     tags: ['WhatsApp API', 'AI & Automation'],
-    content: `Traditional email cart abandonment sequences currently average a 18-22% open rate and less than 3% click-through rate. Most commercial emails land in spam filters or the ignored "Promotions" tab.
+    content: `Email and messaging can play different roles in ecommerce retention. Results depend on audience, consent, message content, and delivery setup.
 
-### The WhatsApp Engagement Shift
-WhatsApp is the primary daily communication platform for over 2 billion people worldwide. Official Meta WhatsApp Cloud API integrations allow brands to send rich, interactive notifications with verified business green ticks:
-- Higher Open Rates: WhatsApp notifications are typically read much faster than promotional emails.
-- One-Click Quick Reply Buttons: "Complete Checkout", "Talk to Concierge", or "Apply 10% Discount".
-- Dynamic Image & Product Carousels: Users see their exact abandoned cart items directly inside the chat window.
+### Compare the channels
+WhatsApp Cloud API integrations can send approved message templates and interactive replies. Available features depend on platform rules and account setup. Email remains useful for longer content and audiences who have agreed to receive it.
 
-### Autonomous Intelligent Follow-Up Logic
-Rather than sending static reminder blasts, our automated funnel implements conversational intelligence:
-1. Trigger (+15 mins): "Hi Rahul! We noticed you left your order in your bag. Would you like us to reserve your size?"
-2. Instant Objection Handling: If the user replies asking about delivery timelines or sizing, our AI bot answers immediately in natural language.
-3. Instant Payment Link: Generates a pre-filled UPI / Stripe payment link inside the chat.
+### Plan a follow-up workflow
+Choose an event that can start a message, confirm the consent and platform requirements, and decide when to route questions to a person. Product links and payment steps depend on the store integration.
 
-### What Brands Typically See
-- Stronger cart recovery performance compared to standard email-only sequences.
-- Faster checkout completion when buyers can resolve questions and pay directly inside WhatsApp.`
+### Review the results
+Compare delivery, replies, checkout activity, and opt-outs for each channel. Use campaign data from the connected systems and avoid assuming that one channel will perform better for every audience.`
   },
   {
     id: 'local-seo-google-maps-3pack-blueprint',
@@ -121,15 +103,13 @@ Rather than sending static reminder blasts, our automated funnel implements conv
     category: 'Local SEO',
     readTime: '6 min read',
     tags: ['Local SEO', 'Paid Ads'],
-    content: `When prospective clients search for "best clinic near me" or "commercial drone shoot Delhi", over 70% of clicks go directly to the top 3 results displayed inside the Google Maps Local Pack.
+    content: `Google Business Profile information can affect how a business appears in local search. Ranking and click patterns vary by query and location.
 
-### The 3 Pillars of Hyperlocal Google Ranking
-1. NAP Consistency (Name, Address, Phone): We sync your exact business information across 50+ tier-1 business directories and citation networks.
-2. Review Velocity & Sentiment Funnel: Automated post-purchase WhatsApp review requests that guide happy clients directly to your 5-star Google review link.
-3. Geo-Tagged Media & Localized Landing Pages: High-resolution photos taken on-site with embedded EXIF GPS coordinates uploaded weekly to Google Business Profile.
+### Local search setup
+Keep business name, address, and phone information accurate where listings are used. Review profile categories, service areas, photos, and landing pages. Follow the platform's rules when asking customers for reviews.
 
-### The Real Business Result
-Local retail and healthcare businesses using this blueprint typically see steady growth in direct phone calls and direction requests as their profile authority and review count build.`
+### Measure activity
+Track calls, direction requests, and website visits where the profile provides those measures. Changes vary by business, query, competition, and location.`
   },
   {
     id: 'autonomous-ai-voice-agents-for-business',
@@ -141,7 +121,7 @@ Local retail and healthcare businesses using this blueprint typically see steady
     category: 'AI & Automation',
     readTime: '7 min read',
     tags: ['AI & Automation', 'WhatsApp API'],
-    content: `Traditional IVR phone menus ("Press 1 for Sales, Press 2 for Support") frustrate callers and lead to abandoned inquiries. Meanwhile, hiring 24/7 call center staff creates massive salary overhead.
+    content: `Phone menus and staffed reception each have tradeoffs for incoming inquiries. Voice automation can be one option when a business wants to route calls or answer common questions.
 
 ### The Ultra-Low Latency Voice Pipeline
 We architect real-time voice agents that sound completely natural and respond with low latency:

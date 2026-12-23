@@ -47,16 +47,16 @@ export default function AiAgentsDemo() {
     const q = userQuery.toLowerCase();
 
     if (q.includes('drone') || q.includes('fpv') || q.includes('shoot') || q.includes('camera') || q.includes('video')) {
-      return "Our aerial cinematography package starts at ₹14,999 ($350). It includes 4K/60fps HDR raw D-Log footage, indoor CineWhoop FPV walkthroughs, and licensed DGCA pilot permits with same-week turnaround!";
+      return "Our aerial cinematography package starts at ₹14,999 ($350). It includes 4K/60fps HDR raw D-Log footage, indoor CineWhoop FPV walkthroughs, and licensed DGCA pilot permits. Scheduling depends on location and project scope.";
     }
     if (q.includes('price') || q.includes('cost') || q.includes('rate') || q.includes('quote')) {
-      return "GrowthHikes provides transparent tier pricing: Local SEO from ₹9,999/mo, WhatsApp Cloud API Bots from ₹14,999, Next.js Web Platforms from ₹24,999, and Mobile Apps from ₹44,999. Use the Instant Estimator on this page to build an exact bundle!";
+      return "GrowthHikes lists starting prices for Local SEO, WhatsApp Cloud API bots, Next.js web platforms, and mobile apps. Use the estimator to prepare a project estimate.";
     }
     if (q.includes('whatsapp') || q.includes('bot') || q.includes('api')) {
-      return "We deploy official Meta WhatsApp Cloud API bots with green-tick verification, automated product catalog checkout, instant PDF quote dispatch, and multi-agent shared inboxes. Setup takes just 7–10 days.";
+      return "We can configure WhatsApp Cloud API workflows for catalogs, quote requests, and shared inboxes. Available features and setup time depend on the account and project.";
     }
     if (q.includes('seo') || q.includes('google') || q.includes('map') || q.includes('local')) {
-      return "Our Hyperlocal SEO service focuses on owning the Google Local 3-Pack. We optimize your GBP profile, sync 50+ NAP directory citations, and deploy automated WhatsApp review funnels to maximize inbound calls.";
+      return "Our local SEO service can include Google Business Profile updates, local citation work, and review follow-up workflows to support local search visibility.";
     }
     if (q.includes('app') || q.includes('mobile') || q.includes('react') || q.includes('flutter') || q.includes('next')) {
       return "We build smooth cross-platform mobile apps (React Native & Flutter) and fast Next.js 15 web applications. Every project features strict TypeScript typing, CI/CD pipelines, and app store approval compliance.";
@@ -150,7 +150,7 @@ export default function AiAgentsDemo() {
               }}
             >
               <MessageSquare size={16} />
-              <span>24/7 Support Concierge</span>
+              <span>AI Support Concierge</span>
             </button>
 
             <button
@@ -175,7 +175,7 @@ export default function AiAgentsDemo() {
           </div>
         </div>
 
-        {/* Tab 1: 24/7 AI Support Concierge Sandbox */}
+        {/* Tab 1: AI Support Concierge Demo */}
         {activeTab === 'support' && (
           <div className="glass-card" style={{ maxWidth: '820px', margin: '0 auto', borderRadius: '24px', overflow: 'hidden', border: '1px solid rgba(255, 255, 255, 0.1)' }}>
             {/* Chat Header */}
@@ -204,7 +204,7 @@ export default function AiAgentsDemo() {
                   <strong style={{ color: '#fff', fontSize: '0.98rem', display: 'block' }}>GrowthHikes Concierge</strong>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                     <span style={{ width: '7px', height: '7px', borderRadius: '50%', background: '#00c896', boxShadow: '0 0 6px #00c896' }} />
-                    <span style={{ color: '#00c896', fontSize: '0.78rem', fontWeight: 600 }}>Active Online • 0ms Latency</span>
+                    <span style={{ color: '#00c896', fontSize: '0.78rem', fontWeight: 600 }}>Interactive demo</span>
                   </div>
                 </div>
               </div>
@@ -430,7 +430,7 @@ export default function AiAgentsDemo() {
               </h3>
 
               <div style={{ color: isCalling ? '#00c896' : '#94a3b8', fontSize: '0.9rem', fontWeight: 600 }}>
-                {isCalling ? `Connected • ${formatDuration(callDuration)} | Latency <550ms` : 'Ready to simulate automated telephone reception'}
+                {isCalling ? `Demo call • ${formatDuration(callDuration)}` : 'Ready to simulate automated telephone reception'}
               </div>
             </div>
 
@@ -534,8 +534,8 @@ export default function AiAgentsDemo() {
               <div style={{ display: 'flex', gap: '8px', alignItems: 'flex-start' }}>
                 <CheckCircle2 size={16} color="#00c896" style={{ flexShrink: 0, marginTop: '2px' }} />
                 <div>
-                  <strong style={{ color: '#fff', fontSize: '0.85rem', display: 'block' }}>&lt;800ms Cellular InCall Auto-Pickup</strong>
-                  <span style={{ color: '#94a3b8', fontSize: '0.78rem' }}>GSM Telecom gateway answers inbound leads instantly.</span>
+                    <strong style={{ color: '#fff', fontSize: '0.85rem', display: 'block' }}>Cellular call workflow</strong>
+                    <span style={{ color: '#94a3b8', fontSize: '0.78rem' }}>Call handling depends on device and network setup.</span>
                 </div>
               </div>
 
@@ -580,7 +580,7 @@ export default function AiAgentsDemo() {
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                 <ShieldCheck size={20} color="#00c896" />
                 <span style={{ fontSize: '0.82rem', color: '#cbd5e1' }}>
-                  <strong>100% Meta Graph API Compliant:</strong> WhatsApp &amp; Instagram DM bots strictly adhere to Meta policies. Zero scraping, zero account ban risk.
+                  <strong>Meta platform integrations:</strong> WhatsApp and Instagram workflows must follow current platform policies. Account status depends on configuration and use.
                 </span>
               </div>
               <span style={{
@@ -591,7 +591,7 @@ export default function AiAgentsDemo() {
                 padding: '4px 10px',
                 borderRadius: '6px'
               }}>
-                15–30 Min Turnaround Per Business
+                Setup depends on project scope
               </span>
             </div>
           </div>

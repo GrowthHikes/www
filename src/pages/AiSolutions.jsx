@@ -277,7 +277,7 @@ export default function AiSolutions({ onOpenBooking }) {
                 <PhoneCall size={24} />
               </div>
               <h3 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '12px', color: '#fff', fontFamily: 'var(--font-display)' }}>
-                Ultra-Low Latency Voice Bots
+                Voice Bots
               </h3>
               <p style={{ color: '#94a3b8', fontSize: '0.94rem', lineHeight: 1.6, marginBottom: '16px' }}>
                 Real-time human-sounding voice agents for appointment reminders, inbound reception, and customer follow-up calls in English & Hindi.
@@ -285,7 +285,7 @@ export default function AiSolutions({ onOpenBooking }) {
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.86rem', color: '#cbd5e1' }}>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <CheckCircle2 size={15} color="#818cf8" />
-                  <span>&lt;450ms conversational latency</span>
+                  <span>Response timing depends on the voice and network setup</span>
                 </li>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <CheckCircle2 size={15} color="#818cf8" />
@@ -326,7 +326,7 @@ export default function AiSolutions({ onOpenBooking }) {
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.86rem', color: '#cbd5e1' }}>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <CheckCircle2 size={15} color="#38bdf8" />
-                  <span>100% private & SOC2/GDPR compliant</span>
+                  <span>Data handling depends on the selected services and deployment</span>
                 </li>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <CheckCircle2 size={15} color="#38bdf8" />
@@ -613,9 +613,9 @@ export default function AiSolutions({ onOpenBooking }) {
               border: '1px solid rgba(255, 255, 255, 0.08)',
             }}
           >
-            <span>NODES: 08 ACTIVE</span>
-            <span>LATENCY: 18ms</span>
-            <span style={{ color: '#1ddca8' }}>STATUS: ONLINE</span>
+            <span>AGENT WORKFLOW DEMO</span>
+            <span>LIVE METRICS: NOT SHOWN</span>
+            <span style={{ color: '#1ddca8' }}>STATUS: INTERACTIVE PREVIEW</span>
           </div>
 
           {/* Status HUD (Top Right) */}
@@ -771,7 +771,7 @@ export default function AiSolutions({ onOpenBooking }) {
                       Autonomous Multi-Agents
                     </h3>
                     <p className="ae-cdesc" style={{ color: '#94a3b8', fontSize: '0.92rem', lineHeight: 1.6 }}>
-                      We combine LLM reasoning with programmatic cron workers and webhooks to manage booking calendars, invoicing, and lead routing 24/7.
+                      We combine language models with scheduled jobs and webhooks to manage booking calendars, invoicing, and lead routing when configured.
                     </p>
                   </article>
 
@@ -805,7 +805,7 @@ export default function AiSolutions({ onOpenBooking }) {
                 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                     <ShieldCheck size={20} color="#1ddca8" />
-                    <span style={{ fontSize: '0.88rem', color: '#94a3b8' }}>Enterprise Grade Security · SOC2 &amp; GDPR Compliant Pipeline</span>
+                    <span style={{ fontSize: '0.88rem', color: '#94a3b8' }}>Security and data handling depend on project configuration</span>
                   </div>
 
                   <button

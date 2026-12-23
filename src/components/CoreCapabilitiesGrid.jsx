@@ -19,7 +19,7 @@ const CAPABILITIES = [
     number: '02',
     title: 'Autonomous AI Agents & Bots',
     tag: 'AUTOMATION',
-    desc: 'Automated multi-agent workflows, 24/7 WhatsApp customer intake bots, AI voice receptionists, and direct CRM sync.',
+    desc: 'Automated workflows, WhatsApp customer intake, AI voice reception, and CRM integrations configured for each project.',
     icon: Bot,
     color: '#8dffe0',
     link: '/solutions',

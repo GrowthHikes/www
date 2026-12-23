@@ -302,7 +302,7 @@ export default function Contact() {
                     <Clock size={18} color="#facc15" />
                     <div>
                       <span style={{ fontSize: '0.78rem', color: '#64748b', display: 'block' }}>Operating Hours</span>
-                      <span style={{ color: '#cbd5e1', fontSize: '0.88rem' }}>24/7 Asynchronous Lab • Phone lines 9am - 9pm IST</span>
+                      <span style={{ color: '#cbd5e1', fontSize: '0.88rem' }}>Email inquiries are asynchronous • Phone lines 9am - 9pm IST</span>
                     </div>
                   </div>
                 </div>

@@ -20,7 +20,7 @@ const STEPS = [
   {
     step: '03',
     title: 'AI Agent & Cloud Deployment',
-    desc: 'We configure custom WhatsApp bots, CRM automations, and AI receptionists trained on your knowledge base to capture, qualify, and convert leads 24/7 with fast automated responses.',
+    desc: 'We configure WhatsApp workflows, CRM automations, and AI receptionists using selected business information. Responses and integrations depend on project setup.',
     icon: Cpu,
     color: '#4f46e5',
   },

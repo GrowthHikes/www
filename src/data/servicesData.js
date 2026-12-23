@@ -124,7 +124,7 @@ export const SERVICES_DATA = [
     turnaround: '3 - 5 Days',
     type: 'Per Shoot / Retainer',
     metric: '4K 60FPS HDR • DGCA Certified',
-    metrics: ['4K 60FPS HDR', '100% DGCA Compliant', 'Sub-3-Day Turnaround'],
+    metrics: ['4K 60FPS HDR', '100% DGCA Compliant', '3–5 Day Turnaround'],
     deliverables: [
       'Raw 10-bit D-Log 4K footage + color-graded master cuts',
       'Dynamic indoor FPV walkthroughs optimized for 9:16 vertical Reels',
@@ -157,10 +157,10 @@ export const SERVICES_DATA = [
     turnaround: 'Monthly Retainer',
     type: 'Monthly Retainer',
     metric: 'Local Map Pack Optimization',
-    metrics: ['Local Pack Optimization', 'Inbound Call Growth', '50+ NAP Citations'],
+    metrics: ['Local Pack Optimization', 'Business profile updates', 'Citation review'],
     deliverables: [
       'Full GBP category tuning, service cataloging, and geo-tagged media',
-      'Citation generation across 50+ high-authority business directories',
+      'Local citation review and updates where applicable',
       'Automated post-purchase review collection via WhatsApp/SMS',
       'Geo-targeted local landing pages and localized schema markup'
     ],
@@ -213,7 +213,7 @@ export const SERVICES_DATA = [
     name: 'Paid Advertising (Meta, Google & CAPI)',
     title: 'Paid Advertising (Meta, Google & CAPI)',
     icon: 'Target',
-    tagline: 'Laser-targeted customer acquisition with verified positive ROAS.',
+    tagline: 'Paid campaigns measured against agreed business goals.',
     shortDesc: 'Full-funnel media buying across Meta Ads (Reels, Feed), Google Search, Performance Max, and YouTube in-stream.',
     description: 'Full-funnel media buying across Meta Ads (Reels, Feed), Google Search, Performance Max, and YouTube in-stream.',
     priceStarts: '₹19,999/mo',
@@ -223,8 +223,8 @@ export const SERVICES_DATA = [
     timeline: 'Monthly Retainer',
     turnaround: 'Monthly Retainer',
     type: 'Monthly Retainer',
-    metric: '4.8x Avg Client ROAS',
-    metrics: ['4.8x Average ROAS', 'Server-Side CAPI', 'Zero Wasted Ad Spend'],
+    metric: 'Campaign Reporting',
+    metrics: ['Server-Side CAPI', 'ROAS and CPA reporting', 'Campaign optimization'],
     deliverables: [
       'Audience segmentation, competitor research, and creative angle testing',
       'Meta Conversions API (CAPI) bypass for iOS 14.5+ tracking',
@@ -246,7 +246,7 @@ export const SERVICES_DATA = [
     name: 'User Generated Content (UGC Engine)',
     title: 'User Generated Content (UGC Engine)',
     icon: 'Camera',
-    tagline: 'Authentic creator videos that outperform polished corporate ads by 300%.',
+    tagline: 'Creator videos for social campaigns and product storytelling.',
     shortDesc: 'Vetted creator network of relatable creators producing hook-tested problem/solution videos ready for TikTok, Reels, and Meta Ads.',
     description: 'Vetted creator network of relatable creators producing hook-tested problem/solution videos ready for TikTok, Reels, and Meta Ads.',
     priceStarts: '₹12,999',
@@ -289,8 +289,8 @@ export const SERVICES_DATA = [
     timeline: 'Monthly Retainer',
     turnaround: 'Monthly Retainer',
     type: 'Monthly Retainer',
-    metric: '42% Avg Open Rate',
-    metrics: ['42% Open Rate', 'Zero Spam Folder', '30%+ Retention Lift'],
+    metric: 'Email campaign workflows',
+    metrics: ['Audience segmentation', 'Deliverability setup', 'Retention campaigns'],
     deliverables: [
       'Welcome sequence, Abandoned Cart recovery, and Post-Purchase upsells',
       'Custom HTML/CSS email templates responsive on mobile and desktop',
@@ -300,7 +300,7 @@ export const SERVICES_DATA = [
     features: [
       'Predictive customer segmentation based on buying behavior',
       'A/B tested subject lines and preview text',
-      'Zero-cookie attribution tracking',
+      'Campaign attribution reporting',
       'Automated list hygiene and unengaged subscriber pruning'
     ]
   },
@@ -331,7 +331,7 @@ export const SERVICES_DATA = [
       'Built-in analytics, GA4, Meta CAPI, and schema markup'
     ],
     features: [
-      'Zero-CLS layout stability and mobile-first responsive fluid grids',
+      'Responsive layouts and layout-shift review',
       'Interactive micro-animations and conversion-optimized CTAs',
       'End-to-end type safety, SEO meta tags, and SSL security',
       'Automated CI/CD deployment pipelines'
@@ -355,7 +355,7 @@ export const SERVICES_DATA = [
     timeline: '3 - 6 Weeks',
     turnaround: '3 - 6 Weeks',
     type: 'Project Sprint',
-    metric: '60 FPS Native Performance',
+    metric: 'Cross-platform mobile apps',
     metrics: ['₹79,999 Full Package', 'iOS & Android Ready', 'Play & App Store Submission'],
     deliverables: [
       'Production-ready APK, AAB, and iOS IPA builds',
@@ -388,12 +388,12 @@ export const SERVICES_DATA = [
     timeline: '1 - 2 Weeks',
     turnaround: '1 - 2 Weeks',
     type: 'Setup + Retainer',
-    metric: 'Meta Omnichannel • 98% Open Rate',
-    metrics: ['Instagram & WhatsApp Unified', 'Instant Quote PDF', 'Official Meta API Verified'],
+    metric: 'Meta messaging workflows',
+    metrics: ['Instagram and WhatsApp options', 'Quote request workflows', 'Platform API setup'],
     deliverables: [
       'Official Meta WhatsApp Business Cloud & Instagram DM API integration',
       'Interactive button menus, list pickers, and product catalogs',
-      'Dynamic PDF quotation generator sent instantly in chat',
+      'Quote request and document workflows configured for the project',
       'Automated order and appointment confirmation notifications'
     ],
     features: [
@@ -411,9 +411,9 @@ export const SERVICES_DATA = [
     name: 'Autonomous AI Support Concierges (RAG)',
     title: 'Autonomous AI Support Concierges (RAG)',
     icon: 'Bot',
-    tagline: '24/7 intelligent customer support powered by your business documentation.',
-    shortDesc: 'Custom RAG-powered AI chat concierges trained on your company knowledge, handling queries in 40+ languages with automated uptime monitoring.',
-    description: 'Custom RAG-powered AI chat concierges trained on your company knowledge, handling queries in 40+ languages with automated uptime monitoring.',
+    tagline: 'AI support workflows connected to selected business documentation.',
+    shortDesc: 'Chat assistants can retrieve information from selected company FAQs and documents, with optional escalation to a person. Language support and integrations depend on setup.',
+    description: 'Chat assistants can retrieve information from selected company FAQs and documents, with optional escalation to a person. Language support and integrations depend on setup.',
     priceStarts: '₹19,999',
     startingPrice: '₹19,999',
     priceFrom: '$500',
@@ -421,8 +421,8 @@ export const SERVICES_DATA = [
     timeline: '1 - 2 Weeks',
     turnaround: '1 - 2 Weeks',
     type: 'Setup + Retainer',
-    metric: '85% Deflection Rate',
-    metrics: ['40+ Languages', '<2s Response Time', '85% Deflection Rate'],
+    metric: 'Configurable knowledge sources',
+    metrics: ['Website chat widget', 'FAQ and document retrieval', 'Human escalation options'],
     deliverables: [
       'Embedded responsive web widget with custom branding',
       'Vector database knowledge retrieval (RAG) against your FAQs/docs',
@@ -433,7 +433,7 @@ export const SERVICES_DATA = [
       'Hallucination guardrails and strict brand tone guidelines',
       'Interactive appointment booking and lead scoring',
       'Real-time conversation transcripts and sentiment analytics',
-      'Self-improving feedback loop from human operator corrections'
+      'Review and update knowledge sources based on operator feedback'
     ]
   },
   {
@@ -444,31 +444,31 @@ export const SERVICES_DATA = [
     name: 'Autonomous AI Voice Calling Agents (Concierge Included)',
     title: 'Autonomous AI Voice Calling Agents (Concierge Included)',
     icon: 'PhoneCall',
-    tagline: 'Ultra-low latency human-like voice agents for inbound receptionist & 60s callbacks. Autonomous Support Concierge included as a subset!',
-    shortDesc: 'Never let another lead go cold. Low-latency AI voice agents over standard telephone lines, with 24/7 Autonomous Support Concierge included in the package.',
-    description: 'Never let another lead go cold. Our autonomous AI voice agents dial inbound or outbound over standard telephone networks with fluid, natural pauses, answering questions and booking calendar slots. Includes Autonomous Support Concierge as an integrated subset.',
+    tagline: 'Voice workflows for inbound and outbound calls.',
+    shortDesc: 'Voice agents can answer questions and connect with calendar workflows over supported telephone integrations. Availability and behavior depend on setup.',
+    description: 'Voice agents can answer questions and connect with calendar workflows over supported telephone integrations. Availability and behavior depend on setup.',
     priceStarts: '₹24,999',
     startingPrice: '₹24,999',
     priceFrom: '$300',
     priceINR: '₹24,999',
-    timeline: '15-30 Mins Setup',
-    turnaround: '15 - 30 Minutes',
+    timeline: 'Setup based on project scope',
+    turnaround: 'Setup based on project scope',
     type: 'Setup + Usage',
-    metric: 'Low-Latency Auto-Answer • Bilingual Hindi/English',
-    metrics: ['15-30 Min Onboarding', 'Fast Cellular Pickup', 'Hardware DSP Noise Masking', 'Hindi & English'],
+    metric: 'Voice call workflows',
+    metrics: ['Calendar integration options', 'Hindi and English setup options'],
     deliverables: [
       'Android GSM InCall Gateway with low-latency cellular auto-answer',
       'Hardware DSP noise suppression (VOICE_RECOGNITION) for clear speech',
       'Bilingual Hindi & English real-time NLP speech processing turn loop',
       'Local mobile storage: call audio (.m4a) and transcripts (.txt) saved to device',
       'Render-hosted enterprise voice backend with API key licensing',
-      '100% Meta Graph API compliant WhatsApp & Instagram DM bots'
+      'WhatsApp and Instagram messaging integrations, subject to platform review and configuration'
     ],
     features: [
       'Responsive interruption handling and natural turn-taking',
       'Direct calendar booking via WhatsApp or voice confirmation',
       'Follows Meta Graph API policies to reduce restriction risk',
-      'Fast 15-30 minute zero-touch onboarding per business'
+      'Setup and onboarding based on project requirements'
     ]
   },
   {
@@ -547,8 +547,8 @@ export const SERVICES_DATA = [
     title: 'Server-Side Meta CAPI & Conversion Tracking (Fix iOS 14 Drop-Offs)',
     icon: 'Target',
     tagline: 'Recover lost ad conversions and fix iOS 14 tracking blind spots with server-side GTM and Meta CAPI.',
-    shortDesc: 'Bypass browser ad blockers and iOS tracking loss using first-party server-side tagging (sGTM) on Cloudflare Workers, Meta Conversions API (CAPI), and live ROAS dashboards.',
-    description: 'Bypass browser ad blockers and iOS tracking loss using first-party server-side tagging (sGTM) on Cloudflare Workers, Meta Conversions API (CAPI), and live ROAS dashboards.',
+    shortDesc: 'Use first-party server-side tagging (sGTM), Meta Conversions API (CAPI), and campaign reporting where the platform and store setup support them.',
+    description: 'Use first-party server-side tagging (sGTM), Meta Conversions API (CAPI), and campaign reporting where the platform and store setup support them.',
     priceStarts: '₹16,999',
     startingPrice: '₹16,999',
     priceFrom: '$450',
@@ -556,17 +556,17 @@ export const SERVICES_DATA = [
     timeline: '3 - 5 Days',
     turnaround: '3 - 5 Days',
     type: 'Infrastructure Setup',
-    metric: '100% Tracking Resilience',
-    metrics: ['8.5+ Event Match Score', 'Zero Lost Conversions', 'Looker Studio Sync'],
+    metric: 'Server-side measurement setup',
+    metrics: ['Event reporting', 'Looker Studio sync', 'Platform diagnostics'],
     deliverables: [
       'Server-side GTM (sGTM) deployed on Cloudflare Workers or Google Cloud Run',
-      'Meta Conversions API (CAPI) deduplication with Event Match Quality > 8.5',
+      'Meta Conversions API (CAPI) event setup and diagnostics',
       'First-party cookie server gateway bypassing Safari/iOS 14.5+ tracking blockers',
-      'Live Looker Studio executive dashboard tracking exact blended ROAS and CPA',
+      'Looker Studio dashboard for reported ROAS and CPA',
       'Direct webhook sync sending offline purchase & lead events to Meta & Google Ads'
     ],
     features: [
-      'Cookie-less first-party tracking resilience against iOS browser restrictions',
+      'First-party measurement options for supported browser and platform setups',
       'Automated Telegram/Slack notification on abnormal ROAS or conversion drops',
       'UTM parameter standardization across all outbound marketing channels',
       'Full documentation and handover training with lead engineers'
@@ -578,17 +578,17 @@ export const TECH_OPTIONS = [
   { id: 'team', label: 'Leave it to GrowthHikes Team (Recommended - Best Stack for Performance & Budget)' },
   { id: 'nextjs', label: 'Next.js 14 & React (Full-Stack TypeScript & Server Components)' },
   { id: 'reactnative', label: 'React Native Expo (Universal iOS & Android App)' },
-  { id: 'flutter', label: 'Flutter & Dart (60 FPS Native Performance)' },
+  { id: 'flutter', label: 'Flutter & Dart' },
   { id: 'nodejs', label: 'Node.js & Express / Fastify Microservices' },
   { id: 'python', label: 'Python & FastAPI (AI, LangChain, RAG Vector Search)' },
-  { id: 'cloudflare', label: 'Cloudflare Workers & D1 (Zero Cold-Start Edge Serverless)' },
+  { id: 'cloudflare', label: 'Cloudflare Workers & D1' },
   { id: 'wordpress', label: 'WordPress / Headless WooCommerce' },
   { id: 'custom', label: 'Custom Specification / Other' }
 ];
 
 export const SCOPE_LOCK_AGREEMENT = {
   agency_responsibility: [
-    '100% full source code ownership handover via GitHub / GitLab upon milestone completion',
+    'Source code handover via GitHub or GitLab, as agreed for the project',
     'Automated CI/CD build & deployment pipelines (Render, Cloudflare, or AWS)',
     '30-day post-launch bug warranty with priority SLA support',
     'Transparent asynchronous progress tracking and daily sprint updates'

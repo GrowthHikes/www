@@ -52,7 +52,7 @@ const METHODOLOGY_PHASES = [
     watermark: '03',
     step: 'Phase 03',
     title: 'Autonomous AI Multi-Agents & Funnels',
-    text: 'Eliminate human lead decay. We deploy intelligent 24/7 WhatsApp Cloud API agents, low-latency (<450ms) neural voice concierges, and private enterprise RAG systems that close sales and qualify leads on autopilot.',
+    text: 'We build WhatsApp lead intake workflows, voice agents, and retrieval features for business information. Scope and integrations depend on each project.',
     tags: ['WhatsApp Cloud API', 'Real-Time Voice AI', 'Internal RAG', 'Automated CRM Sync']
   },
   {
@@ -80,7 +80,7 @@ const DO_CARDS = [
   {
     title: 'Automated Fast-Response Systems',
     text: 'AI voice bots and WhatsApp funnels are configured to respond promptly to customer leads around the clock.',
-    tag: '24/7 Automation'
+    tag: 'Workflow Automation'
   },
   {
     title: 'Direct Access to Lead Engineers',
@@ -102,7 +102,7 @@ const DONT_CARDS = [
   },
   {
     title: 'Manual Human Bottlenecks',
-    text: 'Lead inquiries sit in CRM inboxes for 4 to 8 hours until human reps clock in, resulting in 70%+ lead dropoff and lost sales.',
+    text: 'Delays in responding to lead inquiries can affect follow-up. Routing and response times depend on staffing and workflow setup.',
     tag: 'Slow Response'
   },
   {
@@ -112,16 +112,16 @@ const DONT_CARDS = [
   }
 ];
 
-// Global Delivery Hubs
+// Service regions
 const GLOBAL_HUBS = [
-  { id: 'del', name: 'New Delhi & NCR', region: 'India HQ', lat: 28.61, lon: 77.20, role: 'Global Studio & Fleet Labs', uptime: '99.99%', latency: '12ms' },
-  { id: 'blr', name: 'Bengaluru', region: 'India Tech Hub', lat: 12.97, lon: 77.59, role: 'AI Engineering Core', uptime: '99.98%', latency: '15ms' },
-  { id: 'nyc', name: 'New York', region: 'North America', lat: 40.71, lon: -74.01, role: 'Executive Client Desk', uptime: '99.99%', latency: '22ms' },
-  { id: 'sfo', name: 'San Francisco', region: 'North America', lat: 37.77, lon: -122.42, role: 'Tech & Venture Accounts', uptime: '99.99%', latency: '28ms' },
-  { id: 'lon', name: 'London', region: 'Europe', lat: 51.51, lon: -0.13, role: 'European Delivery Hub', uptime: '99.99%', latency: '35ms' },
-  { id: 'dub', name: 'Dubai', region: 'Middle East', lat: 25.20, lon: 55.27, role: 'GCC Luxury Media Desk', uptime: '99.98%', latency: '42ms' },
-  { id: 'sgp', name: 'Singapore', region: 'Asia Pacific', lat: 1.35, lon: 103.82, role: 'APAC Operations & Growth', uptime: '99.99%', latency: '24ms' },
-  { id: 'syd', name: 'Sydney', region: 'Oceania', lat: -33.87, lon: 151.21, role: 'ANZ Digital Delivery', uptime: '99.97%', latency: '58ms' }
+  { id: 'del', name: 'New Delhi & NCR', region: 'India', lat: 28.61, lon: 77.20, role: 'Project scope confirmed per engagement' },
+  { id: 'blr', name: 'Bengaluru', region: 'India', lat: 12.97, lon: 77.59, role: 'Project scope confirmed per engagement' },
+  { id: 'nyc', name: 'New York', region: 'North America', lat: 40.71, lon: -74.01, role: 'Project scope confirmed per engagement' },
+  { id: 'sfo', name: 'San Francisco', region: 'North America', lat: 37.77, lon: -122.42, role: 'Project scope confirmed per engagement' },
+  { id: 'lon', name: 'London', region: 'Europe', lat: 51.51, lon: -0.13, role: 'Project scope confirmed per engagement' },
+  { id: 'dub', name: 'Dubai', region: 'Middle East', lat: 25.20, lon: 55.27, role: 'Project scope confirmed per engagement' },
+  { id: 'sgp', name: 'Singapore', region: 'Asia Pacific', lat: 1.35, lon: 103.82, role: 'Project scope confirmed per engagement' },
+  { id: 'syd', name: 'Sydney', region: 'Oceania', lat: -33.87, lon: 151.21, role: 'Project scope confirmed per engagement' }
 ];
 
 export default function About({ onOpenBooking }) {
@@ -740,7 +740,7 @@ export default function About({ onOpenBooking }) {
         </div>
       </section>
 
-      {/* 5. Global Service Delivery Hub Network (ms section from Talencee) */}
+      {/* 5. Service delivery regions */}
       <section className="ms" style={{ padding: '80px 0 100px 0', background: '#030407', borderTop: '1px solid rgba(255, 255, 255, 0.06)' }}>
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: '40px' }}>
@@ -758,7 +758,7 @@ export default function About({ onOpenBooking }) {
               marginBottom: '14px',
             }}>
               <Globe size={14} />
-              <span>GLOBAL DELIVERY REACH</span>
+              <span>PROJECT DELIVERY</span>
             </div>
             <h2 style={{
               fontSize: 'clamp(2rem, 4vw, 3rem)',
@@ -767,10 +767,10 @@ export default function About({ onOpenBooking }) {
               fontFamily: 'var(--font-display)',
               marginBottom: '12px',
             }}>
-              Global Service Delivery Network
+              Service delivery regions
             </h2>
             <p style={{ color: '#94a3b8', fontSize: '1.05rem', maxWidth: '640px', margin: '0 auto' }}>
-              We deploy our FPV drone pilots, AI automation pipelines, and software engineers to clients worldwide.
+              We work on software, creative production, and automation projects. Scope and availability are confirmed for each engagement.
             </p>
           </div>
 
@@ -878,7 +878,7 @@ export default function About({ onOpenBooking }) {
                     {selectedHub.name} · <span style={{ color: '#1ddca8', fontWeight: 600 }}>{selectedHub.region}</span>
                   </h4>
                   <span style={{ fontSize: '0.8rem', color: '#94a3b8' }}>
-                    {selectedHub.role} · Edge Latency: {selectedHub.latency}
+                    {selectedHub.role}
                   </span>
                 </div>
               </div>

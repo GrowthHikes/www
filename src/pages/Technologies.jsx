@@ -119,7 +119,7 @@ export default function Technologies({ onOpenBooking }) {
             }}>
               <Smartphone size={24} color="#38bdf8" style={{ marginBottom: '14px' }} />
               <h3 style={{ color: '#fff', fontSize: '1.2rem', fontWeight: 700, marginBottom: '8px' }}>
-                60 FPS Native Performance
+                Cross-platform mobile apps
               </h3>
               <p style={{ color: '#94a3b8', fontSize: '0.9rem', lineHeight: 1.6 }}>
                 Using React Native and Flutter with native bridge optimizations, smooth reanimated transitions, and offline-first SQLite synchronization.

@@ -225,7 +225,7 @@ export const TECHNOLOGIES_LIST = [
 export const INDUSTRIES_SERVED = [
   { name: 'Ecommerce & D2C', desc: 'Custom storefronts, Klaviyo lifecycle automation, and high-converting paid ads.' },
   { name: 'Real Estate & Hospitality', desc: 'Cinematic 4K/FPV drone walkthroughs, localized Google 3-Pack SEO, and lead funnels.' },
-  { name: 'Healthcare & Wellness', desc: 'HIPAA-conscious appointment booking, multilingual AI support, and local clinic discovery.' },
+  { name: 'Healthcare & Wellness', desc: 'Appointment booking, multilingual support, and local clinic discovery.' },
   { name: 'Logistics & Supply Chain', desc: 'Real-time GPS tracking apps, automated dispatch WhatsApp bots, and custom ERPs.' },
   { name: 'Education & EdTech', desc: 'LMS platforms, student lead generation funnels, and interactive admission chatbots.' },
   { name: 'Manufacturing & B2B', desc: 'High-authority B2B lead generation, verified decision-maker databases, and quotation engines.' }

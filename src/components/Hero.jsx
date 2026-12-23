@@ -426,20 +426,20 @@ export default function Hero({ onOpenBooking, onOpenCalculator }) {
               backdropFilter: 'blur(10px)',
             }}>
               <div>
-                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#1ddca8', fontFamily: 'var(--font-display)' }}>10M+</div>
-                <div style={{ fontSize: '0.8rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Organic Reel Views</div>
+                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#1ddca8', fontFamily: 'var(--font-display)' }}>Reels</div>
+                <div style={{ fontSize: '0.8rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Short-form video production</div>
               </div>
               <div>
-                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#38bdf8', fontFamily: 'var(--font-display)' }}>340%</div>
-                <div style={{ fontSize: '0.8rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Average ROAS on Ads</div>
+                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#38bdf8', fontFamily: 'var(--font-display)' }}>Paid Ads</div>
+                <div style={{ fontSize: '0.8rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Campaign management</div>
               </div>
               <div>
                 <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#8dffe0', fontFamily: 'var(--font-display)' }}>4K HDR</div>
                 <div style={{ fontSize: '0.8rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Licensed DGCA Drone Pilots</div>
               </div>
               <div>
-                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#a78bfa', fontFamily: 'var(--font-display)' }}>24/7</div>
-                <div style={{ fontSize: '0.8rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>AI Autonomous Lead Capture</div>
+                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#a78bfa', fontFamily: 'var(--font-display)' }}>AI Leads</div>
+                <div style={{ fontSize: '0.8rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Automated lead intake workflows</div>
               </div>
             </div>
 
