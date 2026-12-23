@@ -156,7 +156,7 @@ export const SERVICES_DATA = [
     timeline: 'Monthly Retainer',
     turnaround: 'Monthly Retainer',
     type: 'Monthly Retainer',
-    metric: 'Top 3 Map Pack Guarantee',
+    metric: 'Local Map Pack Optimization',
     metrics: ['Top 3 Map Pack', '300%+ Inbound Calls', '50+ NAP Citations'],
     deliverables: [
       'Full GBP category tuning, service cataloging, and geo-tagged media',
@@ -314,7 +314,7 @@ export const SERVICES_DATA = [
     icon: 'Globe',
     tagline: 'WordPress websites starting at ₹24,999 or ultra-fast Next.js apps with 95+ Core Web Vitals.',
     shortDesc: 'Production-ready WordPress business websites and custom Next.js 15 web applications built for speed, SEO, and conversions.',
-    description: 'We deliver polished WordPress websites starting at ₹24,999 and custom Next.js full-stack web platforms hosted on global edge networks with sub-second page loads.',
+    description: 'We deliver polished WordPress websites starting at ₹24,999 and custom Next.js full-stack web platforms hosted on global edge networks built for fast page loads.',
     priceStarts: '₹24,999',
     startingPrice: '₹24,999',
     priceFrom: '$300',
@@ -412,8 +412,8 @@ export const SERVICES_DATA = [
     title: 'Autonomous AI Support Concierges (RAG)',
     icon: 'Bot',
     tagline: '24/7 intelligent customer support powered by your business documentation.',
-    shortDesc: 'Custom RAG-powered AI chat concierges trained on your company knowledge, handling queries in 40+ languages with zero downtime.',
-    description: 'Custom RAG-powered AI chat concierges trained on your company knowledge, handling queries in 40+ languages with zero downtime.',
+    shortDesc: 'Custom RAG-powered AI chat concierges trained on your company knowledge, handling queries in 40+ languages with automated uptime monitoring.',
+    description: 'Custom RAG-powered AI chat concierges trained on your company knowledge, handling queries in 40+ languages with automated uptime monitoring.',
     priceStarts: '₹19,999',
     startingPrice: '₹19,999',
     priceFrom: '$500',
@@ -465,7 +465,7 @@ export const SERVICES_DATA = [
       '100% Meta Graph API compliant WhatsApp & Instagram DM bots'
     ],
     features: [
-      'Sub-second interruption handling and fluid turn-taking',
+      'Responsive interruption handling and natural turn-taking',
       'Direct calendar booking via WhatsApp or voice confirmation',
       'Zero risk of Meta account restriction or shadowbans',
       'Fast 15-30 minute zero-touch onboarding per business'

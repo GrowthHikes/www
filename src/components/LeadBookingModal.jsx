@@ -558,7 +558,7 @@ export default function LeadBookingModal({ isOpen, onClose, initialData = {} }) 
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px', color: '#94a3b8' }}>
                   <div>
-                    <span style={{ color: '#38bdf8', fontWeight: 600, display: 'block' }}>GrowthHikes Guarantees:</span>
+                    <span style={{ color: '#38bdf8', fontWeight: 600, display: 'block' }}>Engagement Standards:</span>
                     <span>• 100% full source code ownership handover</span><br />
                     <span>• Automated CI/CD deployment & 30-day bug warranty</span>
                   </div>

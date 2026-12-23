@@ -285,7 +285,7 @@ export default function Hero({ onOpenBooking, onOpenCalculator }) {
               color: '#ffffff',
               fontFamily: 'var(--font-display)',
             }}>
-              ENGINEERED FOR EXPONENTIAL BRAND SCALE WITH{' '}
+              ENGINEERED FOR SCALABLE BRAND GROWTH WITH{' '}
               <span style={{
                 background: 'linear-gradient(135deg, #1ddca8 0%, #8dffe0 50%, #6366f1 100%)',
                 WebkitBackgroundClip: 'text',

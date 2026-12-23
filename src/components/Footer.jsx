@@ -79,7 +79,7 @@ export default function Footer({ onOpenBooking }) {
             maxWidth: '680px',
             margin: '0 auto 32px auto',
           }}>
-            From 4K FPV drone cinematography and viral Meta reels to production Next.js web platforms and autonomous AI voice agents—GrowthHikes drives exponential business results.
+            From 4K FPV drone cinematography and viral Meta reels to production Next.js web platforms and autonomous AI voice agents—GrowthHikes builds systems designed for measurable business growth.
           </p>
 
           <div style={{

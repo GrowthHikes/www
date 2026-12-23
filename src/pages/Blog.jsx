@@ -347,7 +347,7 @@ export default function Blog({ onOpenBooking }) {
                 Want to implement this framework in your business?
               </h4>
               <p style={{ color: '#94a3b8', fontSize: '0.9rem', marginBottom: '16px' }}>
-                Our team can audit your setup and execute these strategies for guaranteed ROI lift.
+                Our team can audit your setup and execute these strategies to help improve campaign performance.
               </p>
               <button
                 onClick={() => {

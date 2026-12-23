@@ -73,13 +73,13 @@ const DO_CARDS = [
     tag: 'One Dedicated Team'
   },
   {
-    title: 'Guaranteed 2-Week Sprint Velocity',
+    title: '2-Week Sprint Cycles',
     text: 'From shoot storyboard to live WhatsApp AI bot deployment, our agile cycles deliver production-ready assets every 14 days.',
     tag: 'Rapid Turnaround'
   },
   {
-    title: 'Autonomous Zero-Latency Systems',
-    text: 'AI voice bots and WhatsApp funnels respond to customer leads within 2 seconds, 24 hours a day, 365 days a year.',
+    title: 'Automated Fast-Response Systems',
+    text: 'AI voice bots and WhatsApp funnels are configured to respond promptly to customer leads around the clock.',
     tag: '24/7 Automation'
   },
   {

@@ -107,7 +107,7 @@ export default function Technologies({ onOpenBooking }) {
                 Kubernetes, Self-Hosted & Multi-Cloud
               </h3>
               <p style={{ color: '#94a3b8', fontSize: '0.9rem', lineHeight: 1.6 }}>
-                Our team is well-versed in Kubernetes container orchestration, sovereign self-hosted infrastructure, and enterprise cloud deployments across AWS, GCP, and Azure with 99.99% uptime guarantees.
+                Our team is well-versed in Kubernetes container orchestration, sovereign self-hosted infrastructure, and cloud deployments across AWS, GCP, and Azure designed for high availability.
               </p>
             </div>
 
