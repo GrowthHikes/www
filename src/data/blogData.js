@@ -135,7 +135,7 @@ Local retail and healthcare businesses using this blueprint typically see steady
     id: 'autonomous-ai-voice-agents-for-business',
     slug: 'autonomous-ai-voice-agents-for-business',
     title: 'Low-Latency Voice AI: Automating Inbound Booking Calls',
-    excerpt: 'An inside look at our low-latency neural voice pipeline designed to handle inbound customer booking calls around the clock without hold queues.',
+    excerpt: 'An overview of voice tools for inbound booking calls and calendar, CRM, and WhatsApp integrations.',
     date: 'Sep 20, 2026',
     author: 'AI Engineering',
     category: 'AI & Automation',
@@ -150,6 +150,6 @@ We architect real-time voice agents that sound completely natural and respond wi
 - Voice Synthesis (TTS): Expressive, realistic human voices capable of natural pauses, inflections, and smooth switching between English and Hindi.
 
 ### Live Telephony & Calendar Integration
-When a customer calls, the voice agent checks your live Google Calendar or CRM, confirms open booking slots, schedules the appointment, and immediately texts the booking confirmation via WhatsApp. No manual handoff needed.`
+With a configured calendar or CRM integration, the voice agent can check booking availability and send a WhatsApp confirmation after an appointment is scheduled.`
   }
 ];

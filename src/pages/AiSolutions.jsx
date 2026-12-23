@@ -29,13 +29,13 @@ import { WHATSAPP_LINK } from '../data/servicesData';
 
 // 8 Peripheral Neural Nodes for GrowthHikes AI Ecosystem
 const MOTHERBOARD_NODES = [
-  { id: 'whatsapp', label: 'WhatsApp Agent', tag: 'FUNNEL', x: 50, y: 15, delay: 0, Icon: MessageSquare, desc: 'Fast lead qualification, catalog checkout & automated CRM sync' },
-  { id: 'voice', label: 'Voice Concierge', tag: 'VOICE', x: 82, y: 22, delay: 0.1, Icon: PhoneCall, desc: 'Low-latency inbound voice receptionist & outbound reminders' },
-  { id: 'rag', label: 'Vector Memory', tag: 'RAG', x: 92, y: 50, delay: 0.2, Icon: Database, desc: 'Private internal document indexing (Notion, Drive, SQL, PDFs)' },
-  { id: 'vision', label: '4K Vision AI', tag: 'VISION', x: 82, y: 78, delay: 0.3, Icon: Eye, desc: 'Automated video hook extraction, scene detection & asset tagging' },
-  { id: 'meta', label: 'Meta Ads ROAS', tag: 'ROAS', x: 50, y: 85, delay: 0.4, Icon: Target, desc: 'Dynamic ad iteration, budget re-allocation & webhook ingestion' },
+  { id: 'whatsapp', label: 'WhatsApp Agent', tag: 'FUNNEL', x: 50, y: 15, delay: 0, Icon: MessageSquare, desc: 'Lead qualification, catalog checkout & CRM integrations' },
+  { id: 'voice', label: 'Voice Concierge', tag: 'VOICE', x: 82, y: 22, delay: 0.1, Icon: PhoneCall, desc: 'Inbound voice receptionist & outbound reminders' },
+  { id: 'rag', label: 'Vector Memory', tag: 'RAG', x: 92, y: 50, delay: 0.2, Icon: Database, desc: 'Internal document indexing (Notion, Drive, SQL, PDFs)' },
+  { id: 'vision', label: 'Video Vision AI', tag: 'VISION', x: 82, y: 78, delay: 0.3, Icon: Eye, desc: 'Automated video hook extraction, scene detection & asset tagging' },
+  { id: 'meta', label: 'Meta Ads', tag: 'ADS', x: 50, y: 85, delay: 0.4, Icon: Target, desc: 'Dynamic ad iteration, budget allocation & webhook ingestion' },
   { id: 'claude', label: 'Reasoning Engine', tag: 'LLM', x: 18, y: 78, delay: 0.5, Icon: Brain, desc: 'Claude 3.5 Sonnet / GPT-4o multi-step chain-of-thought routing' },
-  { id: 'workers', label: 'Edge Workers', tag: 'OPS', x: 8, y: 50, delay: 0.6, Icon: Zap, desc: 'Zero-cold-start globally distributed Cloudflare edge microservices' },
+  { id: 'workers', label: 'Edge Workers', tag: 'OPS', x: 8, y: 50, delay: 0.6, Icon: Zap, desc: 'Cloudflare edge services for request routing and task processing' },
   { id: 'database', label: 'Supabase / PG', tag: 'SYNC', x: 18, y: 22, delay: 0.7, Icon: Server, desc: 'Real-time database triggers, vector embeddings & audit telemetry' },
 ];
 

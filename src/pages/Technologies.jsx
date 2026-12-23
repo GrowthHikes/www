@@ -72,7 +72,7 @@ export default function Technologies({ onOpenBooking }) {
               How We Architect Production Systems
             </h2>
             <p style={{ color: '#94a3b8', fontSize: '1rem', marginTop: '10px' }}>
-              We don’t just write code; we build maintainable, reliable software adhering to strict automated testing and CI/CD protocols.
+              We build maintainable software with automated testing and CI/CD workflows where the project calls for them.
             </p>
           </div>
 
