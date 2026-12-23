@@ -114,7 +114,7 @@ Rather than sending static reminder blasts, our automated funnel implements conv
   {
     id: 'local-seo-google-maps-3pack-blueprint',
     slug: 'local-seo-google-maps-3pack-blueprint',
-    title: 'How to Dominate the Google Local 3-Pack: The Hyperlocal Search Blueprint',
+    title: 'Improving Visibility in the Google Local 3-Pack: A Local Search Guide',
     excerpt: 'A practical framework to improve Google Maps visibility, increase inbound calls, and compete more effectively locally.',
     date: 'Sep 28, 2026',
     author: 'Local Search Lead',
@@ -134,7 +134,7 @@ Local retail and healthcare businesses using this blueprint typically see steady
   {
     id: 'autonomous-ai-voice-agents-for-business',
     slug: 'autonomous-ai-voice-agents-for-business',
-    title: 'Sub-450ms Voice AI: How Autonomous Inbound Receptionists Are Slashing Overhead',
+    title: 'Low-Latency Voice AI: Automating Inbound Booking Calls',
     excerpt: 'An inside look at our low-latency neural voice pipeline designed to handle inbound customer booking calls around the clock without hold queues.',
     date: 'Sep 20, 2026',
     author: 'AI Engineering',
@@ -144,12 +144,12 @@ Local retail and healthcare businesses using this blueprint typically see steady
     content: `Traditional IVR phone menus ("Press 1 for Sales, Press 2 for Support") frustrate callers and lead to abandoned inquiries. Meanwhile, hiring 24/7 call center staff creates massive salary overhead.
 
 ### The Ultra-Low Latency Voice Pipeline
-We architect real-time voice agents that sound completely natural and respond in less than 450 milliseconds:
+We architect real-time voice agents that sound completely natural and respond with low latency:
 - Speech-to-Text (STT): Ultra-fast audio transcription with background noise cancellation.
 - Language Model Core: Claude 3.5 Sonnet / GPT-4o with custom system prompts for company policies and inventory data.
 - Voice Synthesis (TTS): Expressive, realistic human voices capable of natural pauses, inflections, and smooth switching between English and Hindi.
 
 ### Live Telephony & Calendar Integration
-When a customer calls, the voice agent checks your live Google Calendar or CRM, confirms open booking slots, schedules the appointment, and immediately texts the booking confirmation via WhatsApp. Zero human friction.`
+When a customer calls, the voice agent checks your live Google Calendar or CRM, confirms open booking slots, schedules the appointment, and immediately texts the booking confirmation via WhatsApp. No manual handoff needed.`
   }
 ];

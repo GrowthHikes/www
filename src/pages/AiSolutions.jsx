@@ -29,8 +29,8 @@ import { WHATSAPP_LINK } from '../data/servicesData';
 
 // 8 Peripheral Neural Nodes for GrowthHikes AI Ecosystem
 const MOTHERBOARD_NODES = [
-  { id: 'whatsapp', label: 'WhatsApp Agent', tag: 'FUNNEL', x: 50, y: 15, delay: 0, Icon: MessageSquare, desc: 'Fast lead qualification, catalog checkout & instant CRM sync' },
-  { id: 'voice', label: 'Voice Concierge', tag: 'VOICE', x: 82, y: 22, delay: 0.1, Icon: PhoneCall, desc: '<450ms human-sounding inbound receptionist & outbound reminders' },
+  { id: 'whatsapp', label: 'WhatsApp Agent', tag: 'FUNNEL', x: 50, y: 15, delay: 0, Icon: MessageSquare, desc: 'Fast lead qualification, catalog checkout & automated CRM sync' },
+  { id: 'voice', label: 'Voice Concierge', tag: 'VOICE', x: 82, y: 22, delay: 0.1, Icon: PhoneCall, desc: 'Low-latency inbound voice receptionist & outbound reminders' },
   { id: 'rag', label: 'Vector Memory', tag: 'RAG', x: 92, y: 50, delay: 0.2, Icon: Database, desc: 'Private internal document indexing (Notion, Drive, SQL, PDFs)' },
   { id: 'vision', label: '4K Vision AI', tag: 'VISION', x: 82, y: 78, delay: 0.3, Icon: Eye, desc: 'Automated video hook extraction, scene detection & asset tagging' },
   { id: 'meta', label: 'Meta Ads ROAS', tag: 'ROAS', x: 50, y: 85, delay: 0.4, Icon: Target, desc: 'Dynamic ad iteration, budget re-allocation & webhook ingestion' },

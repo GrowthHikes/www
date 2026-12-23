@@ -417,7 +417,7 @@ export default function ServiceDetail({ onOpenBooking }) {
               Need a Custom Bundle or Multi-Service Sprint?
             </h3>
             <p style={{ color: '#94a3b8', fontSize: '0.98rem', maxWidth: '640px', margin: '0 auto 24px auto', lineHeight: 1.6 }}>
-              Most clients pair {service.title} with our Drone Shoots or Next.js Web Platforms for exponential omnichannel lift.
+              Most clients pair {service.title} with our Drone Shoots or Next.js Web Platforms for stronger cross-channel coverage.
             </p>
             <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
               <button

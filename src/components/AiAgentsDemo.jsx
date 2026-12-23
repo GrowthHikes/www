@@ -59,7 +59,7 @@ export default function AiAgentsDemo() {
       return "Our Hyperlocal SEO service focuses on owning the Google Local 3-Pack. We optimize your GBP profile, sync 50+ NAP directory citations, and deploy automated WhatsApp review funnels to maximize inbound calls.";
     }
     if (q.includes('app') || q.includes('mobile') || q.includes('react') || q.includes('flutter') || q.includes('next')) {
-      return "We build 60 FPS cross-platform mobile apps (React Native & Flutter) and sub-second Next.js 15 web applications. Every project features strict TypeScript typing, CI/CD pipelines, and app store approval compliance.";
+      return "We build smooth cross-platform mobile apps (React Native & Flutter) and fast Next.js 15 web applications. Every project features strict TypeScript typing, CI/CD pipelines, and app store approval compliance.";
     }
     if (q.includes('contact') || q.includes('phone') || q.includes('call') || q.includes('whatsapp') || q.includes('location')) {
       return `You can reach our directors directly on WhatsApp or call us at ${CONTACT_PHONE_IN}. We operate studios in India with global client support!`;
