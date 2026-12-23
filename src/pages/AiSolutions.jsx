@@ -70,16 +70,6 @@ const CLIENT_TESTIMONIALS = [
     rating: 5,
     metric: '60% Workload Reduction',
     tag: 'Enterprise RAG'
-  },
-  {
-    id: 4,
-    name: 'Priya Sharma',
-    role: 'Head of Growth, Vivant Luxury Goods',
-    image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80',
-    text: "Clean handoff between our Instagram Reels campaigns and automated WhatsApp checkout. The GrowthHikes team shipped on schedule and kept everything maintainable.",
-    rating: 5,
-    metric: '4.2x ROAS Multiplier',
-    tag: 'D2C E-Commerce'
   }
 ];
 
@@ -798,7 +788,7 @@ export default function AiSolutions({ onOpenBooking }) {
                       Zero Model Lock-In
                     </h3>
                     <p className="ae-cdesc" style={{ color: '#94a3b8', fontSize: '0.92rem', lineHeight: 1.6 }}>
-                      Engineered with provider-agnostic routing. Switch between Claude 3.5 Sonnet, GPT-4o, and DeepSeek with zero downtime.
+                      Engineered with provider-agnostic routing. Switch between Claude 3.5 Sonnet, GPT-4o, and DeepSeek without rewriting your application code.
                     </p>
                   </article>
                 </div>

@@ -29,7 +29,7 @@ export default function Home({ onOpenBooking, onOpenCalculator }) {
       {/* 2. Trusted By Leaders Marquee */}
       <TrustedBanner />
 
-      {/* 3. Core Flagship Capabilities (Meteors & Cyber Cards) */}
+      {/* 3. Core Capabilities */}
       <CoreCapabilitiesGrid onSelectService={handleSelectService} />
 
       {/* 4. 4K Drone Cinematography & FPV Showcase */}
