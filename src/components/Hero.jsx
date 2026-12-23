@@ -319,7 +319,7 @@ export default function Hero({ onOpenBooking, onOpenCalculator }) {
               marginBottom: '36px',
             }}>
               <span className="hs-badge-dot" />
-              <span>4K FPV DRONE CINEMA &nbsp;·&nbsp; AI REELS &nbsp;·&nbsp; HIGH-ROAS FUNNELS &nbsp;·&nbsp; CUSTOM SOFTWARE</span>
+              <span>4K FPV DRONE CINEMA &nbsp;·&nbsp; AI REELS &nbsp;·&nbsp; PAID AD FUNNELS &nbsp;·&nbsp; CUSTOM SOFTWARE</span>
             </div>
 
             {/* Interactive Action Controls */}

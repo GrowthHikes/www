@@ -146,7 +146,7 @@ export const SERVICES_DATA = [
     name: 'Hyperlocal SEO & Google Business Profile',
     title: 'Hyperlocal SEO & Google Business Profile',
     icon: 'MapPin',
-    tagline: 'Own the top 3 spots in Google Local 3-Pack and dominate area searches.',
+    tagline: 'Improve visibility in Google Local 3-Pack and local area searches.',
     shortDesc: 'Aggressive local map ranking, Google Business Profile optimization, local citations, and review automation funnels.',
     description: 'Aggressive local map ranking, Google Business Profile optimization, local citations, and review automation funnels.',
     priceStarts: '₹9,999/mo',
@@ -157,7 +157,7 @@ export const SERVICES_DATA = [
     turnaround: 'Monthly Retainer',
     type: 'Monthly Retainer',
     metric: 'Local Map Pack Optimization',
-    metrics: ['Top 3 Map Pack', '300%+ Inbound Calls', '50+ NAP Citations'],
+    metrics: ['Local Pack Optimization', 'Inbound Call Growth', '50+ NAP Citations'],
     deliverables: [
       'Full GBP category tuning, service cataloging, and geo-tagged media',
       'Citation generation across 50+ high-authority business directories',
@@ -322,8 +322,8 @@ export const SERVICES_DATA = [
     timeline: '1 - 3 Weeks',
     turnaround: '1 - 3 Weeks',
     type: 'Project Sprint',
-    metric: '99+ Lighthouse Score',
-    metrics: ['WordPress from ₹24,999', 'Next.js 15 & Vite', '<800ms LCP & 100% SEO'],
+    metric: 'Performance & SEO Best Practices',
+    metrics: ['WordPress from ₹24,999', 'Next.js 15 & Vite', 'Fast LCP & Technical SEO'],
     deliverables: [
       'Full WordPress website or custom Next.js responsive platform',
       'SSR/SSG architecture hosted on Cloudflare Edge global CDN',
@@ -400,7 +400,7 @@ export const SERVICES_DATA = [
       'Multi-agent shared inbox for human support staff',
       'Automated abandoned lead follow-up sequences across IG & WA',
       'Webhook integration with Shopify, WooCommerce, and CRMs',
-      'Zero risk of number bans using official Cloud API'
+      'Built on official Cloud API for policy compliance'
     ]
   },
   {
@@ -454,10 +454,10 @@ export const SERVICES_DATA = [
     timeline: '15-30 Mins Setup',
     turnaround: '15 - 30 Minutes',
     type: 'Setup + Usage',
-    metric: '<800ms Auto-Answer • Bilingual Hindi/English',
-    metrics: ['15-30 Min Onboarding', '<800ms Cellular Pickup', 'Hardware DSP Noise Masking', 'Hindi & English'],
+    metric: 'Low-Latency Auto-Answer • Bilingual Hindi/English',
+    metrics: ['15-30 Min Onboarding', 'Fast Cellular Pickup', 'Hardware DSP Noise Masking', 'Hindi & English'],
     deliverables: [
-      'Android GSM InCall Gateway auto-answers cellular calls in <800ms',
+      'Android GSM InCall Gateway with low-latency cellular auto-answer',
       'Hardware DSP noise suppression (VOICE_RECOGNITION) for clear speech',
       'Bilingual Hindi & English real-time NLP speech processing turn loop',
       'Local mobile storage: call audio (.m4a) and transcripts (.txt) saved to device',
@@ -467,7 +467,7 @@ export const SERVICES_DATA = [
     features: [
       'Responsive interruption handling and natural turn-taking',
       'Direct calendar booking via WhatsApp or voice confirmation',
-      'Zero risk of Meta account restriction or shadowbans',
+      'Follows Meta Graph API policies to reduce restriction risk',
       'Fast 15-30 minute zero-touch onboarding per business'
     ]
   },

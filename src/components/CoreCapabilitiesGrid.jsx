@@ -9,7 +9,7 @@ const CAPABILITIES = [
     number: '01',
     title: '4K FPV Drone Cinematography',
     tag: 'PRODUCTION',
-    desc: 'Breathtaking 4K aerial shots and high-speed FPV flythroughs by licensed DGCA pilots for real estate, luxury resorts, hospitality, and viral brand commercials.',
+    desc: '4K aerial shots and high-speed FPV flythroughs by licensed DGCA pilots for real estate, luxury resorts, hospitality, and brand commercials.',
     icon: Camera,
     color: '#1ddca8',
     link: '/services/drone-shooting',
@@ -29,7 +29,7 @@ const CAPABILITIES = [
     number: '03',
     title: 'Performance Marketing & Viral Reels',
     tag: 'GROWTH',
-    desc: 'High-converting Meta & Google ad funnels paired with algorithmically engineered short-form video reels that produce predictable, high-ROAS returns.',
+    desc: 'Meta & Google ad funnels paired with short-form video reels built for measurable campaign performance and conversion tracking.',
     icon: TrendingUp,
     color: '#38bdf8',
     link: '/services/social-media',
@@ -47,9 +47,9 @@ const CAPABILITIES = [
   {
     id: 'local-seo',
     number: '05',
-    title: 'Hyper-Local SEO & Map Dominance',
+    title: 'Hyper-Local SEO & Map Visibility',
     tag: 'VISIBILITY',
-    desc: 'Place your physical business or regional service in the top 3 of Google Local Map Packs, outranking competitors and driving high-intent inbound calls.',
+    desc: 'Optimize your physical business or regional service for Google Local Map Packs to improve local visibility and drive high-intent inbound calls.',
     icon: MapPin,
     color: '#facc15',
     link: '/services/local-seo',
@@ -92,7 +92,7 @@ export default function CoreCapabilitiesGrid({ onSelectService }) {
                 textTransform: 'uppercase',
                 marginBottom: '10px',
               }}>
-                [ REVERSE-ENGINEERED FOR SCALE ]
+                [ BUILT FOR SCALABLE GROWTH ]
               </div>
               <h2 style={{
                 fontSize: 'clamp(2.2rem, 4.2vw, 3.4rem)',
@@ -102,7 +102,7 @@ export default function CoreCapabilitiesGrid({ onSelectService }) {
                 letterSpacing: '-0.02em',
                 lineHeight: 1.15,
               }}>
-                Our Flagship <span style={{ color: '#1ddca8' }}>Growth Capabilities</span>
+                Our Core <span style={{ color: '#1ddca8' }}>Growth Capabilities</span>
               </h2>
               <p style={{ color: '#94a3b8', fontSize: '1.05rem', maxWidth: '680px', marginTop: '12px' }}>
                 Each capability works together: video production brings qualified attention, while automated follow-up and custom software convert inquiries into booked revenue.
