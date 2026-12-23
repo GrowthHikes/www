@@ -26,8 +26,8 @@ const STEPS = [
   },
   {
     step: '04',
-    title: 'Hyper-Scale & Revenue Optimization',
-    desc: 'With conversion funnels locked and inbound leads converting automatically, we dial in paid Meta & Google Ads and Local SEO to drive exponential revenue velocity.',
+    title: 'Paid Scaling & Conversion Tuning',
+    desc: 'Once funnels and follow-up automation are live, we scale Meta and Google Ads alongside Local SEO to increase qualified lead volume.',
     icon: Rocket,
     color: '#09090b',
   },

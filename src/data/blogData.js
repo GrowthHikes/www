@@ -71,7 +71,7 @@ Our engineering team refactored the storefront onto Next.js 15 with React Server
     content: `Traditional real estate listings rely on wide-angle photos that look sterile, edited, and uninspiring. Buyers cannot get a true spatial feel for a property from 2D static images.
 
 ### The Power of Continuous One-Take FPV Cinematography
-Using custom-built, lightweight CineWhoop drones equipped with protected ducted propellers and stabilized 4K 10-bit cameras, our DGCA-licensed pilots fly smoothly from the driveway, through the front entrance, across living spaces, and out through the balcony over the pool in a single seamless cut.
+Using custom-built, lightweight CineWhoop drones equipped with protected ducted propellers and stabilized 4K 10-bit cameras, our DGCA-licensed pilots fly smoothly from the driveway, through the front entrance, across living spaces, and out through the balcony over the pool in a single continuous cut.
 
 ### Why This Triggers Emotional Buying Decisions
 1. True Spatial Continuity: The viewer intuitively understands room dimensions and flow.
@@ -79,7 +79,7 @@ Using custom-built, lightweight CineWhoop drones equipped with protected ducted 
 3. Trust & Transparency: There are no hidden corners or deceiving angles—what you see is the actual property.
 
 ### Case Study: Luxury Golf Course Villa Launch
-- Content: One 60-second seamless 4K FPV flythrough.
+- Content: One 60-second continuous 4K FPV flythrough.
 - Distribution: Meta Instagram Ads targeting high-net-worth real estate investors in Delhi-NCR, Mumbai, and Dubai.
 - Results: 450,000+ organic video views, 180+ qualified private tour bookings, and 8 luxury units sold within 14 days of campaign release.`
   },
@@ -147,7 +147,7 @@ Our local retail and healthcare clients experience an average 3.2x increase in d
 We architect real-time voice agents that sound completely natural and respond in less than 450 milliseconds:
 - Speech-to-Text (STT): Ultra-fast audio transcription with background noise cancellation.
 - Language Model Core: Claude 3.5 Sonnet / GPT-4o with custom system prompts for company policies and inventory data.
-- Voice Synthesis (TTS): Expressive, realistic human voices capable of natural pauses, inflections, and seamless switching between English and Hindi.
+- Voice Synthesis (TTS): Expressive, realistic human voices capable of natural pauses, inflections, and smooth switching between English and Hindi.
 
 ### Live Telephony & Calendar Integration
 When a customer calls, the voice agent checks your live Google Calendar or CRM, confirms open booking slots, schedules the appointment, and immediately texts the booking confirmation via WhatsApp. Zero human friction.`

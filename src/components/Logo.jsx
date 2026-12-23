@@ -174,7 +174,7 @@ export default function Logo({
                 marginTop: '1px',
               }}
             >
-              UNLOCK YOUR POTENTIAL
+              GROWTH & ENGINEERING
             </span>
           )}
         </div>

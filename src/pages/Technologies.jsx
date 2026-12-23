@@ -56,7 +56,7 @@ export default function Technologies({ onOpenBooking }) {
             maxWidth: '750px',
             margin: '0 auto 36px auto',
           }}>
-            From dynamic websites to feature-rich mobile applications, we harness the power of top-tier technologies to make your digital experience functional, resilient, and user-friendly.
+            We build web and mobile applications with reliable, maintainable stacks designed for performance and clear operations.
           </p>
         </div>
       </section>

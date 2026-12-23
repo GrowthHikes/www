@@ -222,7 +222,7 @@ export default function Footer({ onOpenBooking }) {
             </div>
 
             <p style={{ lineHeight: 1.6, marginBottom: '20px', color: '#94a3b8' }}>
-              Elite full-service digital growth studio & custom software engineering lab. Empowering ambitious brands with cinematic visuals, hyper-scaled performance ads, and autonomous AI agents.
+              Digital growth studio and software engineering team. We handle drone video production, paid acquisition, WhatsApp automation, and custom web and mobile software.
             </p>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>

@@ -19,7 +19,7 @@ const CAPABILITIES = [
     number: '02',
     title: 'Autonomous AI Agents & Bots',
     tag: 'AUTOMATION',
-    desc: 'Self-operating multi-agent workflows, 24/7 WhatsApp customer acquisition bots, AI voice receptionists, and seamless CRM synchronization.',
+    desc: 'Automated multi-agent workflows, 24/7 WhatsApp customer intake bots, AI voice receptionists, and direct CRM sync.',
     icon: Bot,
     color: '#8dffe0',
     link: '/solutions',
@@ -39,7 +39,7 @@ const CAPABILITIES = [
     number: '04',
     title: 'Full-Stack Software, SaaS & Apps',
     tag: 'ENGINEERING',
-    desc: 'Ultra-fast web platforms, custom CRM/ERP systems, and native iOS & Android applications built with modern React, Flutter, Python, and cloud microservices.',
+    desc: 'Web platforms, custom CRM/ERP tools, and iOS and Android apps built with React, Flutter, Python, and cloud services.',
     icon: Code2,
     color: '#6366f1',
     link: '/services/software-dev',
@@ -59,7 +59,7 @@ const CAPABILITIES = [
     number: '06',
     title: 'Brand Identity & Visual Ecosystems',
     tag: 'CREATIVE',
-    desc: 'Iconic brand identity systems, high-end motion design, and UI/UX design systems that command immediate authority and premium market pricing.',
+    desc: 'Brand identity systems, motion design, and UI/UX systems built for clarity and consistent presentation across channels.',
     icon: Sparkles,
     color: '#ec4899',
     link: '/services/branding-creative',
@@ -75,15 +75,6 @@ export default function CoreCapabilitiesGrid({ onSelectService }) {
       padding: '100px 0',
       overflow: 'hidden',
     }}>
-      {/* Falling Meteors */}
-      <div className="tlc-meteors" aria-hidden="true" style={{ pointerEvents: 'none', position: 'absolute', inset: 0, overflow: 'hidden' }}>
-        <div className="tlc-m1" style={{ position: 'absolute', width: '2px', height: '140px', background: 'linear-gradient(to bottom, transparent, #1ddca8)', animation: 'tlcFall 9s linear infinite', top: '-100px', left: '15%' }} />
-        <div className="tlc-m2" style={{ position: 'absolute', width: '2px', height: '180px', background: 'linear-gradient(to bottom, transparent, #38bdf8)', animation: 'tlcFall 12s linear infinite 3s', top: '-120px', left: '45%' }} />
-        <div className="tlc-m3" style={{ position: 'absolute', width: '1.5px', height: '120px', background: 'linear-gradient(to bottom, transparent, #8dffe0)', animation: 'tlcFall 8s linear infinite 6s', top: '-80px', left: '75%' }} />
-        <div className="tlc-m4" style={{ position: 'absolute', width: '2px', height: '160px', background: 'linear-gradient(to bottom, transparent, #6366f1)', animation: 'tlcFall 14s linear infinite 1.5s', top: '-140px', left: '30%' }} />
-        <div className="tlc-m5" style={{ position: 'absolute', width: '1.5px', height: '130px', background: 'linear-gradient(to bottom, transparent, #1ddca8)', animation: 'tlcFall 11s linear infinite 4.5s', top: '-90px', left: '90%' }} />
-      </div>
-
       <div className="container" style={{ position: 'relative', zIndex: 2 }}>
         <div style={{ display: 'flex', gap: '32px' }}>
           {/* SideLabel in Dark Theme */}
@@ -114,7 +105,7 @@ export default function CoreCapabilitiesGrid({ onSelectService }) {
                 Our Flagship <span style={{ color: '#1ddca8' }}>Growth Capabilities</span>
               </h2>
               <p style={{ color: '#94a3b8', fontSize: '1.05rem', maxWidth: '680px', marginTop: '12px' }}>
-                Every capability is built to perform in synergy: cinematic visuals capture viral attention, while autonomous AI agents and cloud platforms convert that attention into compounding revenue.
+                Each capability works together: video production brings qualified attention, while automated follow-up and custom software convert inquiries into booked revenue.
               </p>
             </div>
 

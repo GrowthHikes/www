@@ -1,6 +1,6 @@
 export const TECH_INTRO = {
-  headline: "Technologies That Power Digital Dominance",
-  subheadline: "From dynamic websites to feature-rich applications, we harness the power of top-tier technologies to make your digital experience more functional and user-friendly. We are a pioneering software & growth engineering company in India offering end-to-end development solutions prioritizing quality, performance, and client satisfaction."
+  headline: "Technologies We Ship In Production",
+  subheadline: "We build web apps, mobile apps, and automation pipelines with proven, maintainable tools chosen for speed, reliability, and long-term cost control."
 };
 
 export const TECHNOLOGIES_LIST = [

@@ -426,7 +426,7 @@ export const SERVICES_DATA = [
     deliverables: [
       'Embedded responsive web widget with custom branding',
       'Vector database knowledge retrieval (RAG) against your FAQs/docs',
-      'Seamless fallback escalation to human operators via WhatsApp/Email',
+      'Direct fallback escalation to human operators via WhatsApp/Email',
       'CRM sync into HubSpot, Zoho, Google Sheets, or custom database'
     ],
     features: [

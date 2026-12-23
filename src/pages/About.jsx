@@ -60,7 +60,7 @@ const METHODOLOGY_PHASES = [
     watermark: '04',
     step: 'Phase 04',
     title: 'Modern Web Engineering & Edge Cloud Ops',
-    text: 'Zero-bloat, ultra-performant web applications built with Next.js, React, Tailwind CSS, and Cloudflare Workers. We guarantee sub-second LCP scores, bulletproof security, and seamless API integrations.',
+    text: 'Fast web applications built with Next.js, React, Tailwind CSS, and Cloudflare Workers. Focused on sub-second LCP scores, clean security defaults, and direct API integrations.',
     tags: ['Next.js App Router', 'Edge Workers', 'Sub-second LCP', 'Real-Time Telemetry']
   }
 ];
