@@ -36,7 +36,7 @@ const METHODOLOGY_PHASES = [
     watermark: '01',
     step: 'Phase 01',
     title: 'Brand Engineering & Visual Identity',
-    text: 'We strip away superficial fluff and define the emotional core of your brand. From high-conversion typography and dark luxury aesthetics to viral hook frameworks, we engineer assets that dominate attention.',
+    text: 'We remove unnecessary clutter and define the core message of your brand. From clear, conversion-focused typography and refined visual styling to strong video hooks, we build assets that hold attention.',
     tags: ['Design Systems', 'Viral Hook Frameworks', 'Luxury Editorial', 'Conversion UI']
   },
   {

@@ -101,7 +101,7 @@ export const TECHNOLOGIES_LIST = [
     color: '#777bb4',
     bgTint: 'rgba(119, 123, 180, 0.08)',
     borderTint: 'rgba(119, 123, 180, 0.25)',
-    description: 'Battle-tested server-side web development and Laravel enterprise APIs.'
+    description: 'Proven server-side web development and Laravel enterprise APIs.'
   },
   {
     id: 'node',

@@ -29,7 +29,7 @@ import { WHATSAPP_LINK } from '../data/servicesData';
 
 // 8 Peripheral Neural Nodes for GrowthHikes AI Ecosystem
 const MOTHERBOARD_NODES = [
-  { id: 'whatsapp', label: 'WhatsApp Agent', tag: 'FUNNEL', x: 50, y: 15, delay: 0, Icon: MessageSquare, desc: 'Sub-second lead qualification, catalog checkout & instant CRM sync' },
+  { id: 'whatsapp', label: 'WhatsApp Agent', tag: 'FUNNEL', x: 50, y: 15, delay: 0, Icon: MessageSquare, desc: 'Fast lead qualification, catalog checkout & instant CRM sync' },
   { id: 'voice', label: 'Voice Concierge', tag: 'VOICE', x: 82, y: 22, delay: 0.1, Icon: PhoneCall, desc: '<450ms human-sounding inbound receptionist & outbound reminders' },
   { id: 'rag', label: 'Vector Memory', tag: 'RAG', x: 92, y: 50, delay: 0.2, Icon: Database, desc: 'Private internal document indexing (Notion, Drive, SQL, PDFs)' },
   { id: 'vision', label: '4K Vision AI', tag: 'VISION', x: 82, y: 78, delay: 0.3, Icon: Eye, desc: 'Automated video hook extraction, scene detection & asset tagging' },
@@ -149,7 +149,7 @@ export default function AiSolutions({ onOpenBooking }) {
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
             }}>
-              EXPONENTIAL BUSINESS GROWTH
+              MEASURABLE BUSINESS GROWTH
             </span>
           </h1>
 
@@ -244,7 +244,7 @@ export default function AiSolutions({ onOpenBooking }) {
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.86rem', color: '#cbd5e1' }}>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <CheckCircle2 size={15} color="#1ddca8" />
-                  <span>Sub-second natural responses</span>
+                  <span>Fast natural responses</span>
                 </li>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <CheckCircle2 size={15} color="#1ddca8" />
@@ -720,7 +720,7 @@ export default function AiSolutions({ onOpenBooking }) {
                       Strategy-First Architecture
                     </h3>
                     <p className="ae-cdesc" style={{ color: '#94a3b8', fontSize: '0.92rem', lineHeight: 1.6, marginBottom: '24px' }}>
-                      We align every LLM workflow with your bottom-line unit economics, ensuring measurable pipeline revenue rather than empty tech hype.
+                      We align every LLM workflow with your business goals, focusing on measurable pipeline impact rather than unnecessary complexity.
                     </p>
                     {/* Orbital Graphic */}
                     <div className="ae-c01-graphic" aria-hidden="true">
@@ -751,7 +751,7 @@ export default function AiSolutions({ onOpenBooking }) {
                       Measurable ROI Velocity
                     </h3>
                     <p className="ae-cdesc" style={{ color: '#94a3b8', fontSize: '0.92rem', lineHeight: 1.6, marginBottom: '24px' }}>
-                      Directly cuts manual agent hours by 60%+ while driving 3.4x faster lead response times across WhatsApp, phone calls, and web.
+                      Reduces manual follow-up work and speeds up lead response times across WhatsApp, phone calls, and web.
                     </p>
                     <svg className="ae-roi-arrow" viewBox="0 0 100 100" aria-hidden="true" style={{ position: 'absolute', bottom: '20px', right: '20px', width: '48px', height: '48px' }}>
                       <path d="M 80 15 L 95 40 L 85 40 Q 75 80 20 95 Q 65 75 70 40 L 60 40 Z" fill="#1ddca8" />
